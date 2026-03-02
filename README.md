@@ -53,4 +53,4 @@ I build interactive dashboards and perform structured data analysis to generate 
 
 ## 🔗 Connect With Me
 
-LinkedIn: https://www.linkedin.com/in/bhanu-patidar-dataanalytics  
+LinkedIn: https://www.linkedin.com/in/bhanu-patidar  
